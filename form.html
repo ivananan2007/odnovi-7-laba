@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация — Лабораторная работа №6</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sticky-wrapper">
+
+    <header>
+        <h1>Топ Страница Московского Политеха</h1>
+        <nav>
+            <a href="03.02.2026_7.html" class="nav-link">← Вернуться на главную</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Регистрация нового пользователя</h2>
+
+        <form action="https://httpbin.org/post" method="POST" class="registration-form">
+
+            <fieldset>
+                <legend>Личная информация</legend>
+
+                <label for="full-name">Имя:</label>
+                <input type="text" id="full-name" name="name" placeholder="Иван Иванов" required>
+
+                <label for="birth-date">Дата рождения:</label>
+                <input type="date" id="birth-date" name="birthday">
+
+                <label>Пол:</label>
+                <div class="radio-group">
+                    <input type="radio" id="gender-m" name="gender" value="male" checked>
+                    <label for="gender-m" class="label-inline">Мужской</label>
+
+                    <input type="radio" id="gender-f" name="gender" value="female">
+                    <label for="gender-f" class="label-inline">Женский</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Контактные данные</legend>
+
+                <label for="user-pass">Пароль:</label>
+                <input type="password" id="user-pass" name="password" placeholder="Минимум 8 символов" required>
+
+                <label for="user-email">Email:</label>
+                <input type="email" id="user-email" name="email" placeholder="example@mospolytech.ru" required>
+
+                <label for="user-tel">Телефон:</label>
+                <input type="tel" id="user-tel" name="phone" placeholder="+7 (999) 000-00-00">
+
+                <label>Удобный интервал для связи:</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="time-morning" name="contact_time" value="morning">
+                    <label for="time-morning" class="label-inline">Утро</label>
+
+                    <input type="checkbox" id="time-day" name="contact_time" value="day">
+                    <label for="time-day" class="label-inline">День</label>
+
+                    <input type="checkbox" id="time-evening" name="contact_time" value="evening">
+                    <label for="time-evening" class="label-inline">Вечер</label>
+
+                    <input type="checkbox" id="time-night" name="contact_time" value="night">
+                    <label for="time-night" class="label-inline">Ночь</label>
+                </div>
+            </fieldset>
+
+            <div class="form-actions">
+                <button type="submit">💾 Отправить данные</button>
+                <button type="reset">🧹 Очистить форму</button>
+            </div>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026 Московский Политех. Лабораторная работа №6</p>
+    </footer>
+
+</body>
+</html>
